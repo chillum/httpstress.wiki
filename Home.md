@@ -31,7 +31,7 @@ Usage and runtime errors go to stderr.
 Errors:
   - Location: http://localhost
     Count:    334
-  - Location: http://127.0.0.1
+  - Location: https://127.0.0.1
     Count:    333
-Elapsed time: 6.791903888s
+Elapsed time: 4.791903888s
 ```
