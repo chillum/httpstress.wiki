@@ -1,4 +1,4 @@
-Extract the appropriate archive and launch `httpstress-go` with desired [options](../wiki#usage)
+Extract the appropriate archive and launch `httpstress-go` with desired [options](../wiki#environment)
 
 * Windows
   * [64-bit Windows](https://github.com/chillum/httpstress-go/releases/download/v3.1/win64.zip) (recommended)
