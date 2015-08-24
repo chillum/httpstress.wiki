@@ -1,4 +1,4 @@
-## httpstress-go
+## httpstress
 
 CLI utility for stress testing of HTTP servers with many concurrent connections.
 
@@ -12,7 +12,7 @@ Usage and runtime errors go to stderr.
 `GOMAXPROCS` – Go threads number (defaults to CPU count + 1)
 
 ### Usage
-`httpstress-go <URL list> [options]`
+`httpstress <URL list> [options]`
 
 ### Options
 * `URL list` – URLs to fetch (required)
@@ -21,7 +21,7 @@ Usage and runtime errors go to stderr.
 * `-v` – print version to stdout and exit
 
 ### Example usage
-`httpstress-go http://localhost https://google.com -c 1000`
+`httpstress http://localhost https://google.com -c 1000`
 
 ### Notes
 * This ulility takes care of `ulimit -n` on Unix systems: sets it to
