@@ -8,9 +8,6 @@ and `4` if it encounters a `setrlimit(2)`/`getrlimit(2)` error.
 Prints elapsed time and error count for each URL to stdout (if any; does not count successful attempts).
 Usage and runtime errors go to stderr.
 
-### Environment
-`GOMAXPROCS` – Go threads number (defaults to CPU count + 1)
-
 ### Usage
 `httpstress <URL list> [options]`
 
