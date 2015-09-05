@@ -1,4 +1,4 @@
-Extract the appropriate archive and launch `httpstress` with desired [options](../wiki#environment)
+Extract the appropriate archive and launch `httpstress` with desired [options](../wiki#usage)
 
 * Windows
   * [64-bit Windows](https://github.com/chillum/httpstress/releases/download/v4.1/win64.zip) (recommended)
