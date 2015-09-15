@@ -32,3 +32,5 @@ Errors:
     Count:    333
 Elapsed time: 4.791903888s
 ```
+* This utility follows HTTP redirects
+* 5xx HTTP code is not an error: failed requests are requests, that failed to connect
