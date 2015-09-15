@@ -33,4 +33,4 @@ Errors:
 Elapsed time: 4.791903888s
 ```
 * This utility follows HTTP redirects
-* 5xx HTTP code is not an error: failed requests are requests, that failed to connect
+* Non-200 HTTP return code is an error
