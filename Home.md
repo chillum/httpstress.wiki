@@ -1,4 +1,4 @@
-## httpstress
+## httpstress v6
 
 CLI utility for stress testing of HTTP servers with many concurrent connections.
 
@@ -23,14 +23,15 @@ Usage and runtime errors go to stderr.
 ### Notes
 * This ulility takes care of `ulimit -n` on Unix systems: sets it to
   the value of `-c` option plus 6, if the current limit is smaller.
-* Output is YAML-formatted. Example:
-```yaml
-Errors:
-  - Location: http://localhost
-    Count:    334
-  - Location: https://127.0.0.1
-    Count:    333
-Elapsed time: 4.791903888s
+* Output is JSON-formatted. Example:
+```json
+{
+  "errors": {
+    "http://google.com": 3,
+    "http://localhost": 500
+  },
+  "seconds": 12.8
+}
 ```
 * This utility follows HTTP redirects
 * Non-200 HTTP return code is an error
