@@ -1,4 +1,4 @@
-## httpstress 3.1–5.2
+## httpstress 4.1–5.2
 
 CLI utility for stress testing of HTTP servers with many concurrent connections.
 
