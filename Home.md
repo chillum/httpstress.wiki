@@ -1,4 +1,4 @@
-## httpstress v6
+## httpstress 6
 
 CLI utility for stress testing of HTTP servers with many concurrent connections.
 
