@@ -2,8 +2,7 @@
 
 CLI utility for stress testing of HTTP servers with many concurrent connections.
 
-Returns `0` if no errors, `1` if some requests failed, `2` on kill, `3` in case of invalid options
-and `4` if it encounters a `setrlimit(2)`/`getrlimit(2)` error.
+Returns `0` if no errors, `1` if some requests failed, `2` on kill and `3` in case of invalid options.
 
 Prints elapsed time and error count for each URL to stdout (if any; does not count successful attempts).
 Usage and runtime errors go to stderr.
@@ -21,8 +20,6 @@ Usage and runtime errors go to stderr.
 `httpstress http://localhost https://google.com -c 1000`
 
 ### Notes
-* This ulility takes care of `ulimit -n` on Unix systems: sets it to
-  the value of `-c` option plus 6, if the current limit is smaller.
 * Output is JSON-formatted. Example:
 ```json
 {
@@ -35,3 +32,4 @@ Usage and runtime errors go to stderr.
 ```
 * This utility follows HTTP redirects
 * Non-200 HTTP return code is an error
+* Be sure to set `ulimit -n` on Unix systems high enough
