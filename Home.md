@@ -17,15 +17,15 @@ Usage and runtime errors go to stderr.
 * `-v` – print version to stdout and exit
 
 ### Example usage
-`httpstress http://localhost https://google.com -c 1000`
+`httpstress http://localhost https://192.168.1.1 -c 1000`
 
 ### Notes
 * Output is JSON-formatted. Example:
 ```json
 {
   "errors": {
-    "http://google.com": 3,
-    "http://localhost": 500
+    "http://localhost": 500,
+    "https://192.168.1.1": 3
   },
   "seconds": 12.8
 }
