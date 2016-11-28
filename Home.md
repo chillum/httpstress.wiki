@@ -12,7 +12,7 @@ Usage and runtime errors go to stderr.
 
 ### Options
 * `-c <int>`: concurrent connections number (defaults to 1)
-* `-n <int>`: total connections number (optional)
+* `-n <int>`: total connections number (defaults to URL count)
 * `--version`: print version to stdout and exit
 
 ### Example usage
