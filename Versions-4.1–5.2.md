@@ -13,7 +13,7 @@ Usage and runtime errors go to stderr.
 
 ### Options
 * `-c NUM` – concurrent connections number (defaults to 1)
-* `-n NUM` – total connections number (optional)
+* `-n NUM` – total connections number (defaults to URL count)
 * `--version` – print version to stdout and exit
 
 ### Example usage
