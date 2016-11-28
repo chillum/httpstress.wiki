@@ -1,9 +1,9 @@
 Extract the appropriate archive and launch `httpstress` with desired [options](../wiki#usage)
 
 * Windows
-  * [64-bit Windows](https://github.com/chillum/httpstress/releases/download/v6.2/win64.zip) (recommended)
-  * [32-bit Windows](https://github.com/chillum/httpstress/releases/download/v6.2/win32.zip)
-* [macOS](https://github.com/chillum/httpstress/releases/download/v6.2/mac.zip) (10.7 or greater)
+  * [64-bit Windows](https://github.com/chillum/httpstress/releases/download/v6.3/win64.zip) (recommended)
+  * [32-bit Windows](https://github.com/chillum/httpstress/releases/download/v6.3/win32.zip)
+* [macOS](https://github.com/chillum/httpstress/releases/download/v6.3/mac.zip) (10.7 or greater)
 * Linux
-  * [x86-64 Linux](https://github.com/chillum/httpstress/releases/download/v6.2/linux_amd64.zip) (recommended)
-  * [i386 Linux](https://github.com/chillum/httpstress/releases/download/v6.2/linux_386.zip)
+  * [x86-64 Linux](https://github.com/chillum/httpstress/releases/download/v6.3/linux_amd64.zip) (recommended)
+  * [i386 Linux](https://github.com/chillum/httpstress/releases/download/v6.3/linux_386.zip)
