@@ -12,7 +12,6 @@ Usage and runtime errors go to stderr.
 `httpstress [options] <URL list>`
 
 ### Options
-* `URL list` – URLs to fetch (required)
 * `-c NUM` – concurrent connections number (defaults to 1)
 * `-n NUM` – total connections number (optional)
 * `--version` – print version to stdout and exit
