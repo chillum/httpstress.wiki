@@ -9,16 +9,16 @@ Prints elapsed time and error count for each URL to stdout (if any; does not cou
 Usage and runtime errors go to stderr.
 
 ### Usage
-`httpstress <URL list> [options]`
+`httpstress [options] <URL list>`
 
 ### Options
 * `URL list` – URLs to fetch (required)
 * `-c NUM` – concurrent connections number (defaults to 1)
 * `-n NUM` – total connections number (optional)
-* `-v` – print version to stdout and exit
+* `--version` – print version to stdout and exit
 
 ### Example usage
-`httpstress http://localhost https://google.com -c 1000`
+`httpstress -c 1000 http://localhost https://google.com`
 
 ### Notes
 * This ulility takes care of `ulimit -n` on Unix systems: sets it to
