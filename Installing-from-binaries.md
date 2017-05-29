@@ -7,3 +7,4 @@ Extract the appropriate archive and launch `httpstress` with desired [options](.
 * Linux
   * [x86-64 Linux](https://github.com/chillum/httpstress/releases/download/v6.3.1/linux_amd64.zip) (recommended)
   * [i386 Linux](https://github.com/chillum/httpstress/releases/download/v6.3.1/linux_386.zip)
+  * [Linux ARM](https://github.com/chillum/httpstress/releases/download/v6.3.1/linux_arm.zip) (v7 or later)
